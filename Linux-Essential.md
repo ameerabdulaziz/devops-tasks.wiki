@@ -45,26 +45,83 @@ $ ls
 > - show only directories info
 > ```
 > $ ls -d
+> ```
+- Change the current directory to the logged-in user home profile directory
+```
+$ cd 
+$ ~
+```
+> - Change the current directory to the previous path
+> ```
+> $ cd -
+> $ -
+> ```
+> - Change the current directory to the current directory (DO NOTHING)
+> ```
+> $ cd .
+> ```
+> - Change the current directory to the parent directory 
+> ```
+> $ cd ..
+> ```
+> - Change the current directory to the passing directory name
+> ```
+> $ cd {dir-name}
+> ```
+> - Change the current directory to this passing directory path
+> ```
+> $ cd {absolute--dir-path}
+> ```
+- Create a new file
+```
+$ touch {file-name}
+```
+> - Create a new hidden file
+> ```
+> $ touch .{file-name}
+> ```
+> - Create a new file with whitespaces
+> ```
+> $ touch "{file name}"
+> ```
+> - Create a new hidden file with whitespaces
+> ```
+> $ touch ".{file name}"
+> ```
+> - Create a new file in a directory
+> ```
+> $ touch {dir-name/file-name}
+> ```
+> - Create a new file in an absolute directory path
+> ```
+> $ touch {absolute-dir-path/file-name}
+> ```
+- Create a new directory
+```
+$ mkdir {dir-name}
+```
+> - Create a new hidden directory
+> ```
+> $ mkdir .{dir-name}
+> ```
+> - Create a new directory with whitespaces
+> ```
+> $ mkdir "{dir name}"
+> ```
+> - Create a new hidden directory with whitespaces
+> ```
+> $ mkdir ".{dir name}"
+> ```
+> - Create a new directory in another directory
+> ```
+> $ mkdir {dir-name/dir-name}
+> ```
+> - Create a new directory in another absolute directory path
+> ```
+> $ mkdir {absolute-dir-path/file-name}
+> ```
 
-cd |   |   | Change directory to your home
-~ |  
-- |   | Change directory to the previous path
-. |   | Change directory to the current path   (DO NOTHING)
-.. |   | Change directory to the parent path
-{dir-name} |   | Change directory to this directory   name
-{absolute--dir-   path} |   | Change directory to this directory   path
-touch | {file-name} |   | Create new file
-.{file-name} |   | Create new hidden file
-"{file   name}" |   | Create new file with space
-".{file   name}" |   | Create new hidden file with space
-{dir-name/file-name} |   | Create new file in directory
-{absolute--dir-   path/file-name} |   | Create new file in   aboslute directory path
-mkdir | {dir-name} |   | Create new directory
-.{dir-name} |   | Create new hidden directory
-"{dir   name}" |   | Create new directory with space
-".{dir   name}" |   | Create new hidden directory with space
-{dir-name/dir-name} |   | Create new directory in directory
-{absolute--dir-   path/dir-name} |   | Create new directory   in aboslute directory path
+
 cp | {source} {destination} |   | Copy file from source   to destination
 -r | Copy directory from source to   destination
 mv | {source}   {destination} |   | Cut or rename file or   directory from source to destination
@@ -92,4 +149,23 @@ tar | {archived-file}.tar {destination} | -cvf | Archive to file
 {compressed-file}.tar.gz   {destination} | -xvzf | Extract compressed file to destination
 
 
+***
+***
+# Users & Groups
 
+***
+***
+# Processes
+
+***
+***
+
+# Services
+
+***
+***
+
+# Network
+
+***
+***
