@@ -169,3 +169,11 @@ tar | {archived-file}.tar {destination} | -cvf | Archive to file
 
 ***
 ***
+
+# Apps
+***
+***
+
+# Text Processing
+***
+***
