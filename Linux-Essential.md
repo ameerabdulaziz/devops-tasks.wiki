@@ -128,7 +128,7 @@ $ cp {source} {destination}
 > ```
 > $ cp -r {source} {destination}
 > ```
-- Cut or rename files or directories from a source to destination
+- Cut or rename files or directories from a source to a destination
 ```
 $ mv {source} {destination}
 ```
@@ -215,12 +215,48 @@ $ tar -cvf {archived-file}.tar {source}
 > ```
 > $ tar -xvzf {compressed-file}.tar.xz {destination}
 > ```
-
-
 ***
 ***
 # Users & Groups
+- Check the logged-in user
+```
+$ whoami
+```
+- Get the logged-in user's details his user (id, name) his group (id, name) his groups (ids, names)
+```
+$ id
+```
+> - Get a user's details his user (id, name) his group (id, name) his groups (ids, names)
+> ```
+> $ id {user}
+> ```
+- Add new user
+```
+$ adduser {username}
+```
+> - Add a new user with a specific id
+> ```
+> $ adduser -uid {id} {username} 
+> ```
+> - Add a new user with a login shell
+> ```
+> $ adduser --shell {username} 
+> ```
 
+{user} {group} |   | Add user to group
+{user} sudo |   | Add user to sudo group (make him   Administrator user)
+useradd | {usrname} |   | Add inactive user   without password and profile directoy in home
+passwd | {user} |   | Set password to user
+addgoup | {group-name} |   | Add new group
+userdel | {user} |   | Delete user
+-r | Delete user and his directories
+groupdel | {group} |   | Delete group
+usermod | {user} | -aG | Append user to group
+-s | Modify user login   shell
+chown | {user} {dir-name/file-name} |   | Change owner of   file/dir
+  | Change group of   file/dir
+chmod | 0-7   {dir-name/file-name} |   | Change permissions of   file/dir
+  |   |   |  
 ***
 ***
 # Processes
@@ -255,5 +291,13 @@ $ sudo kill {signal} {PID}
 ***
 
 # Text Processing
+
+
+grep | {pattern} {destination} |   | Search for pattern in particular   destination
+-- | -- | -- | --
+-i | Search for pattern in particular destination with ignoring   casesenstive
+-v | Search for pattern in particular destination and output   non-matching lines
+-n | Search for pattern in particular destination and get line   number
+
 ***
 ***
