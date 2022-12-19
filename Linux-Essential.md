@@ -242,21 +242,54 @@ $ adduser {username}
 > ```
 > $ adduser --shell {username} 
 > ```
-
-{user} {group} |   | Add user to group
-{user} sudo |   | Add user to sudo group (make him   Administrator user)
-useradd | {usrname} |   | Add inactive user   without password and profile directoy in home
-passwd | {user} |   | Set password to user
-addgoup | {group-name} |   | Add new group
-userdel | {user} |   | Delete user
--r | Delete user and his directories
-groupdel | {group} |   | Delete group
-usermod | {user} | -aG | Append user to group
--s | Modify user login   shell
-chown | {user} {dir-name/file-name} |   | Change owner of   file/dir
-  | Change group of   file/dir
-chmod | 0-7   {dir-name/file-name} |   | Change permissions of   file/dir
-  |   |   |  
+> - Add a user to a group
+> ```
+> $ adduser {user} {group}
+> ```
+> - Add a user to a `sudo` group (make him an administrator user)
+> ```
+> $ adduser {user} sudo
+> ```
+- Add an inactive user without a password and profile directroy in home
+```
+$ useradd {usrname}
+```
+- Set a password for a user
+```
+$ passwd {user}
+```
+- Add a new group
+```
+$ addgroup {group-name}
+```
+- Delete a user
+```
+$ userdel {user}
+```
+> - Delete a user and his directories
+> ```
+> $ userdel -r {user}
+> ```
+- Delete a group
+```
+$ groupdel {group} 
+```
+- Append a user to a group
+```
+$ usermod {user} -aG {group}
+```
+> - Modify user login shell
+> ```
+> $ usermod {user} -s {shell}
+> ```
+- Change the owner of a file or dir
+```
+$ chown {user} {dir-name/file-name}
+```
+- Change permissions of a file or dir
+```
+$ chmod 0-7 {dir-name/file-name}
+```
 ***
 ***
 # Processes
@@ -268,31 +301,23 @@ $ ps
 > ```
 > $ ps -aux | grep user
 > ```
-
 - Kill any process by id
 ```
 $ sudo kill {signal} {PID}
 ```
 ***
 ***
-
 # Services
-
 ***
 ***
-
 # Network
-
 ***
 ***
-
 # Apps
 ***
 ***
 
 # Text Processing
-
-
 grep | {pattern} {destination} |   | Search for pattern in particular   destination
 -- | -- | -- | --
 -i | Search for pattern in particular destination with ignoring   casesenstive
