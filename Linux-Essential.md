@@ -156,7 +156,19 @@ tar | {archived-file}.tar {destination} | -cvf | Archive to file
 ***
 ***
 # Processes
+- Report a snapshot of the current processes
+```
+$ ps
+```
+> - Report a snapshot of the current processes
+> ```
+> $ ps -aux | grep user
+> ```
 
+- Kill any process by id
+```
+$ sudo kill {signal} {PID}
+```
 ***
 ***
 
