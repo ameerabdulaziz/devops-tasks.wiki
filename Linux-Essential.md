@@ -120,33 +120,101 @@ $ mkdir {dir-name}
 > ```
 > $ mkdir {absolute-dir-path/file-name}
 > ```
-
-
-cp | {source} {destination} |   | Copy file from source   to destination
--r | Copy directory from source to   destination
-mv | {source}   {destination} |   | Cut or rename file or   directory from source to destination
-rm | {file-name} |   | Delete file
--f | Don't prompt the user and to ignore   nonexistent files and arguments
-{dir-name} | -d | Delete empty directory
--r | Delete non-empty directory
-vi | {file-name} |   | Create or edit files
-vim |  
-nano |  
-cat |   | Show file conent
-tac |   | Show file conent in reverse
-head |   | Show first 10 lines of file
--n {number} | Show first n lines of file
-tail |   | Show last 10 lines of   file
--n {number} | Show last n lines of file
-less |   | Show file conent with more features [/ for search ….]
-wc |   | Show line, word, and byte counts for   each file
-file | {file-name} |   | Show file type
-du | {file-name} | -sh | Show disk usage of   files
-tar | {archived-file}.tar {destination} | -cvf | Archive to file
-{compressed-file}.tar.gz   {destination} | -cvzf | Compress to file using gzip   compresion
-{compressed-file}.tar.bz2   {destination} | -cvjf | Compress to file using bzip2   compresion
-{compressed-file}.tar.xz   {destination} | -cvJf | Compress to file using xz compresion
-{compressed-file}.tar.gz   {destination} | -xvzf | Extract compressed file to destination
+- Copy file from source to destination
+```
+$ cp {source} {destination}
+```
+> - Copy directory from source to destination
+> ```
+> $ cp -r {source} {destination}
+> ```
+- Cut or rename files or directories from a source to destination
+```
+$ mv {source} {destination}
+```
+- Delete file
+```
+$ rm {file-name}
+```
+> - Ignore nonexistent files and arguments, never prompt
+> ```
+> $ rm -f {file-name}/{dir-name}
+> ```
+> - Delete empty directory
+> ```
+> $ rm -d {dir-name}
+> $ rmdir {dir-name}
+> ```
+> - Delete non-empty directory
+> ```
+> $ rm -r {dir-name}
+> ```
+- Create or edit files
+```
+$ vi {file-name}
+$ vim {file-name}
+$ nano {file-name}
+```
+- Show file content
+```
+$ cat {file-name}
+```
+- Show file content in reverse
+```
+$ tac {file-name}
+```
+- Show the first 10 lines of a file
+```
+$ head {file-name}
+```
+> - Show the first n lines of a file
+> ```
+> $ head -n {number} {file-name}
+> ```
+- Show the last 10 lines of a file
+```
+$ tail {file-name}
+```
+> - Show the last n lines of a file
+> ```
+> $ tail -n {number} {file-name}
+> ```
+- Show file content with more features [/ for search ….]
+```
+$ less {file-name}
+```
+- Show line, word, and byte counts for each file
+```
+$ wc {file-name}
+```
+- Show file type
+```
+$ file {file-name}
+```
+- Show disk usage of a file
+```
+$ du -sh {file-name}
+```
+- Archive source (directories and files) to tar file
+```
+$ tar -cvf {archived-file}.tar {source}
+```
+> - Compress source (directories and files) to compressed file using gzip compression
+> ```
+> $ tar -cvzf {compressed-file}.tar.gz {source}
+> ```
+> - Compress source (directories and files) to compressed file using bzip2 compression
+> ```
+> $ tar -cvjf {compressed-file}.tar.bz2 {source}
+> ```
+> - Compress source (directories and files) to compressed file using xz compression
+> ```
+> $ tar -cvJf {compressed-file}.tar.xz {source}
+> ```
+> - Extract a compressed file to a destination
+> ```
+> $ tar -xvzf {compressed-file}.tar.xz {destination}
+> ```
 
 
 ***
