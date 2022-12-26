@@ -301,6 +301,22 @@ $ ps
 > ```
 > $ ps -aux | grep user
 > ```
+- Display a tree of processes
+```
+$ pstree
+```
+>> - Show  PIDs
+>> ```
+>> $ pstree -p
+>> ```
+>> - Show specific PID
+>> ```
+>> $ pstree -p {proc-ID}
+>> ```
+- Find the process ID of a running program
+```
+$ pidof 
+```
 - Kill any process by id
 ```
 $ sudo kill {signal} {PID}
