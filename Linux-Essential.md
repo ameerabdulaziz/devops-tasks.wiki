@@ -305,14 +305,14 @@ $ ps
 ```
 $ pstree
 ```
->> - Show  PIDs
->> ```
->> $ pstree -p
->> ```
->> - Show specific PID
->> ```
->> $ pstree -p {proc-ID}
->> ```
+> - Show  PIDs
+> ```
+> $ pstree -p
+> ```
+> - Show specific PID
+> ```
+> $ pstree -p {proc-ID}
+> ```
 - Find the process ID of a running program
 ```
 $ pidof 
