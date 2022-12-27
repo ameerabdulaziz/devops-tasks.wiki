@@ -297,9 +297,17 @@ $ chmod 0-7 {dir-name/file-name}
 ```
 $ ps
 ```
-> - Report a snapshot of the current processes
+> - To see every process on the system using BSD syntax
+> ```
+> $ ps -aux
+> ```
+> - To see every process on the system using BSD syntax and grep on users' processes
 > ```
 > $ ps -aux | grep user
+> ```
+> - To see every process on the system using standard syntax
+> ```
+> $ ps -ef
 > ```
 - Display a tree of processes
 ```
@@ -311,12 +319,20 @@ $ pstree
 > ```
 > - Show specific PID
 > ```
-> $ pstree -p {proc-ID}
+> $ pstree -p {PID}
 > ```
 - Find the process ID of a running program
 ```
 $ pidof 
 ```
+- Display Linux processes
+```
+$ top
+```
+> - Monitor  only  processes  with  specified process IDs
+> ```
+> $ top -p {PID}
+> ```
 - Kill any process by id
 ```
 $ sudo kill {signal} {PID}
