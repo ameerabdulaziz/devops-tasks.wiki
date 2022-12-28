@@ -323,7 +323,11 @@ $ pstree
 > ```
 - Find the process ID of a running program
 ```
-$ pidof 
+$ pgrep {program}
+```
+- Find the process ID of a running program and its child processes
+```
+$ pidof {program}
 ```
 - Display Linux processes
 ```
