@@ -337,9 +337,21 @@ $ top
 > ```
 > $ top -p {PID}
 > ```
-- Kill any process by id
+- signal - overview of signals
 ```
-$ sudo kill {signal} {PID}
+$ man 7 signal
+```
+- Kill any process by id (recommended)
+```
+$ sudo kill -{signal} {PID}
+```
+- Kill all apps including the entered pattern (not recommended)
+```
+$ sudo pkill -{signal} {pattern}
+```
+- Kill all app processes for all users using this app (not recommended)
+```
+$ sudo killall -{signal} {app-name}
 ```
 ***
 ***
