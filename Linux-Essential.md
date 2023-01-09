@@ -356,19 +356,30 @@ $ sudo killall -{signal} {app-name}
 ***
 ***
 # Services
-- Control services by systemd service
-```
-$ sudo systemctl {action} {service}
-```
 - Control services by init service
 ```
 $ sudo service {service} {action}
 ```
 - Start service on reboot by init service
 ```
-$ sudo chkfig {service} on/off
+$ sudo chkconfig {service} on/off
 ```
-
+- Control services by systemd service
+```
+$ sudo systemctl {action} {service}
+```
+- List all depends on dependencies of a service
+```
+$ sudo systemctl list-dependencies {serive}
+```
+- Enable/Disable service to start on boot
+```
+$ sudo systemctl enable/disable {service}
+```
+- Mask(stop from starting again)/unmask services
+```
+$ sudo systemctl mask/unmask {serive}
+```
 ***
 ***
 # Network
