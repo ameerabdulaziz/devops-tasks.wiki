@@ -367,7 +367,7 @@ $ sudo service {service} {action}
 - Control services by systemd service
 ```
 $ sudo systemctl {action} {service}
-> ```
+```
 > - List all depends on dependencies of a service
 > ```
 > $ sudo systemctl list-dependencies {serive}
