@@ -356,6 +356,19 @@ $ sudo killall -{signal} {app-name}
 ***
 ***
 # Services
+- Control services by systemd service
+```
+$ sudo systemctl {action} {service}
+```
+- Control services by init service
+```
+$ sudo service {service} {action}
+```
+- Start service on reboot by init service
+```
+$ sudo chkfig {service} on/off
+```
+
 ***
 ***
 # Network
