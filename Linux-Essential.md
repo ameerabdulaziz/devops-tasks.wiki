@@ -383,6 +383,10 @@ $ sudo systemctl {action} {service}
 ***
 ***
 # Network
+-
+```
+$ ifconfig
+```
 ***
 ***
 # Apps
