@@ -404,7 +404,7 @@ grep | {pattern} {destination} |   | Search for pattern in particular   destina
 ***
 
 
-```linux
+```bash
 sudo apt update
 x = 'test'
 print(x)
