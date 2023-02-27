@@ -402,3 +402,10 @@ grep | {pattern} {destination} |   | Search for pattern in particular   destina
 
 ***
 ***
+
+
+```
+x = 'test'
+print(x)
+print('test')
+```
