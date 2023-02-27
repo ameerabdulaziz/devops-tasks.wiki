@@ -404,7 +404,7 @@ grep | {pattern} {destination} |   | Search for pattern in particular   destina
 ***
 
 
-```
+```python
 x = 'test'
 print(x)
 print('test')
